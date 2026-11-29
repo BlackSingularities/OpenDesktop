@@ -1,14 +1,27 @@
-# OpenDesktop
+<!-- header:start -->
+<h1 align="center">OpenDesktop</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenDesktop – Android" width="460">
+  <a href="https://redzikowski.com/portfolio/opendesktop"><img src="docs/readme/icon.png" alt="OpenDesktop" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/opendesktop">redzikowski.com/portfolio/opendesktop</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Ekran główny, który układa się tak, jak chcesz: siatka, 12 przejść, 11 motywów szuflady i kategorie z AI.</strong><br>
+  <em>A home screen arranged your way: custom grid, 12 transitions, 11 drawer styles and AI categories.</em>
+</p>
 
-<img src="artwork/app-icon.png" alt="OpenDesktop" width="128" />
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/opendesktop"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenDesktop?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Pulpit z zegarem, wyszukiwarką i dokiem" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Szuflada aplikacji z kategoriami" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenDesktop – Kategorie (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Otwarty, rozbudowany launcher (ekran główny) na Androida, napisany w Kotlinie i Jetpack Compose.
 
@@ -101,3 +114,13 @@ na licencji [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); tł
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenDesktop – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/opendesktop">redzikowski.com/portfolio/opendesktop</a></p>
+<!-- posters:end -->

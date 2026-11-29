@@ -11,13 +11,63 @@
       "title": "Ekran główny *po Twojemu*",
       "lead": "Siatka od 3×3 do 10×12, przejścia między ekranami, kategorie aplikacji z AI i szuflada w kilkunastu stylach – od listy po kulę 3D.",
       "shots": [
-        { "src": "../screenshots/android/01-pulpit.png", "caption": "Pulpit" },
-        { "src": "../screenshots/android/02-szuflada.png", "caption": "Kategorie" },
-        { "src": "../screenshots/android/04-kula.png", "caption": "Kula 3D" },
-        { "src": "../screenshots/android/03-style.png", "caption": "Style szuflady" }
+        {
+          "src": "../screenshots/android/01-pulpit.png",
+          "caption": "Pulpit"
+        },
+        {
+          "src": "../screenshots/android/02-szuflada.png",
+          "caption": "Kategorie"
+        },
+        {
+          "src": "../screenshots/android/04-kula.png",
+          "caption": "Kula 3D"
+        },
+        {
+          "src": "../screenshots/android/03-style.png",
+          "caption": "Style szuflady"
+        }
       ],
-      "features": ["siatka do 10×12", "12 przejść między ekranami", "kategorie z AI", "kula, helisa i cylinder 3D", "gesty", "ukrywanie aplikacji"],
-      "meta": "Android 8 lub nowszy"
+      "features": [
+        "siatka do 10×12",
+        "12 przejść między ekranami",
+        "kategorie z AI",
+        "kula, helisa i cylinder 3D",
+        "gesty",
+        "ukrywanie aplikacji"
+      ],
+      "meta": "Android 8 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "A home screen *your way*",
+        "lead": "A grid from 3×3 to 10×12, transitions between screens, AI app categories and an app drawer in over a dozen styles – from a list to a 3D sphere.",
+        "features": [
+          "grid up to 10×12",
+          "12 screen transitions",
+          "AI categories",
+          "3D sphere, helix and cylinder",
+          "gestures",
+          "hiding apps"
+        ],
+        "meta": "Android 8 or newer",
+        "shots": [
+          {
+            "caption": "Home screen"
+          },
+          {
+            "caption": "Categories"
+          },
+          {
+            "caption": "3D sphere"
+          },
+          {
+            "caption": "Drawer styles"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "a fully customisable home screen"
+  }
 }

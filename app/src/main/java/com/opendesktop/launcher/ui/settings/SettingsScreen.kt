@@ -173,6 +173,7 @@ private fun SettingsHome(onClose: () -> Unit, onOpenCategories: () -> Unit, onOp
                 ActionRow(Icons.Rounded.BugReport, com.opendesktop.launcher.feedback.FeedbackText.entryTitle, com.opendesktop.launcher.feedback.FeedbackText.entrySubtitle) { open() }
             }
             ActionRow(Icons.Rounded.LocalCafe, "Postaw kawę", "Wesprzyj rozwój na buycoffee.to") { openUrl(ctx, "https://buycoffee.to/adamredzikowski") }
+            ActionRow(Icons.Rounded.Payments, "PayPal", "Wesprzyj rozwój przez PayPal") { openUrl(ctx, "https://paypal.me/AdamRedzikowski") }
         }
         Text(
             "Otwarty launcher na Androida",

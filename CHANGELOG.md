@@ -1,3 +1,7 @@
+## 2.13.4
+
+- Obok „Postaw kawę” jest teraz także link PayPal do wsparcia rozwoju.
+
 ## 2.13.3
 
 - Widżety innych aplikacji (np. odtwarzacza OpenAMP) nie zamierają już po pewnym czasie: gdy system zerwie ich odświeżanie, pulpit sam je wznawia – zmiana utworu czy pauzy znów pojawia się na widżecie.
